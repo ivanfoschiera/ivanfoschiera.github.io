@@ -176,11 +176,18 @@ main, header, footer { position: relative; z-index: 1; }
 #mobile-menu {
   position: absolute;
   top: 100%; left: 0; right: 0;
+  /* Keep the CV and contact actions reachable in landscape and at high zoom. */
+  max-height: calc(100vh - var(--header-h) - 24px);
+  max-height: calc(100dvh - var(--header-h) - 24px - env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
   background: rgba(8,14,26,0.97);
   border-bottom: 1px solid rgba(255,255,255,0.08);
   box-shadow: 0 24px 48px rgba(0,0,0,0.45);
 }
 #mobile-menu[hidden] { display: none; }
+/* The keyboard must never land on a translated-offscreen header link. */
+html #site-header.header-hidden:has(:focus-visible) { transform: none; }
 
 /* ── Small components ── */
 .accent-line { height: 3px; width: 48px; border-radius: 9999px; }
@@ -627,6 +634,9 @@ main, header, footer { position: relative; z-index: 1; }
   box-shadow: 0 0 0 5px rgba(var(--case-rgb),0.12), 0 0 22px rgba(var(--case-rgb),0.3);
 }
 .case-scale { font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.2; }
+@media (max-width: 380px) {
+  #case-leaseweb .case-scale { font-size: 1.45rem; }
+}
 @media (max-width: 479px) {
   .case-selector { gap: 0.4rem; }
   .case-tab { min-height: 60px; padding: 0.65rem 0.5rem; }

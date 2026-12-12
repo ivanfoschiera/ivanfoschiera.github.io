@@ -43,7 +43,7 @@
     margin-top: 8pt; margin-bottom: 3.5pt; padding-bottom: 1pt;
     break-after: avoid;
   }
-  .profile { color: #64748B; font-size: 9pt; margin-top: 3pt; margin-bottom: 6.5pt; }
+  .profile { color: #475569; font-size: 9pt; margin-top: 3pt; margin-bottom: 6.5pt; }
 
   /* ── Impact cards ── */
   .impact-row { display: flex; gap: 1.8mm; margin-top: 2.75pt; margin-bottom: 6.5pt; }
@@ -59,7 +59,7 @@
   .impact-card.green .impact-number { color: #047857; }
   .impact-card.amber .impact-number { color: #B45309; }
   .impact-label { font-size: 8.5pt; font-weight: bold; margin-bottom: 0.8pt; }
-  .impact-desc { font-size: 8pt; color: #64748B; }
+  .impact-desc { font-size: 8pt; color: #475569; }
 
   /* ── Experience ── */
   .job-header { break-inside: avoid; break-after: avoid; }
@@ -70,11 +70,10 @@
   .job-meta { font-size: 8.5pt; color: #64748B; margin-bottom: 2.25pt; }
   .job-meta .dates { font-style: italic; }
   .job-meta .sep { color: #94A3B8; font-style: normal; }
-  .job-summary { color: #64748B; margin-bottom: 2.25pt; }
+  .job-summary { color: #475569; margin-bottom: 2.25pt; }
   ul { list-style: none; }
-  li { color: #64748B; font-size: 9pt; margin-left: 18pt; padding-left: 0; margin-bottom: 0.8pt; }
-  li { list-style-type: disc; }
-  li::marker { color: #2563EB; }
+  li { color: #475569; font-size: 9pt; margin-left: 18pt; text-indent: -9pt; margin-bottom: 0.8pt; }
+  li::before { color: #2563EB; content: "•\00a0\00a0"; }
 
   /* ── Recommendation ── */
   .quote-card {
@@ -132,7 +131,7 @@
 <div class="section-title">SELECTED IMPACT</div>
 <div class="impact-row">
   <div class="impact-card blue">
-    <div class="impact-number">70% → 99.7%</div>
+    <div class="impact-number">≈70% → 99.7%</div>
     <div class="impact-label">First Pass Yield</div>
     <div class="impact-desc">Lean routines, layout redesign &amp; 5S discipline at WWT's high-volume integration center</div>
   </div>
@@ -143,8 +142,8 @@
   </div>
   <div class="impact-card amber">
     <div class="impact-number">4 → 40+</div>
-    <div class="impact-label">Fabrication Business</div>
-    <div class="impact-desc">Built from scratch as founder - full P&amp;L across operations, quality &amp; client delivery</div>
+    <div class="impact-label">Team Growth at Milimetra</div>
+    <div class="impact-desc">Grew the team as general manager with full P&amp;L responsibility.</div>
   </div>
 </div>
 

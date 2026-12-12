@@ -29,7 +29,7 @@
   <link rel="preload" href="assets/fonts/DMSans-Variable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/ivan-foschiera-portrait.jpg" as="image" fetchpriority="high" />
   <link rel="stylesheet" href="assets/tailwind.css" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="style.css?v=6" />
   <!-- Skins, set by attributes on <html>:
        data-skin="glass" data-glass="soft" = soft glass (default) · data-skin="glass" = bold glass · neither = classic.
        Preview any of them with ?skin=soft, ?skin=glass or ?skin=classic. -->
@@ -42,7 +42,7 @@
       else if (skin === 'glass') html.removeAttribute('data-glass');
     })();
   </script>
-  <script src="script.js?v=11" defer></script>
+  <script src="script.js?v=12" defer></script>
 
   <script type="application/ld+json">
   {
@@ -202,7 +202,7 @@
             <!-- Contact details stay private; enquiries go through the contact section. -->
             <div class="flex flex-wrap gap-5 mt-5 text-slate-400 text-sm fade-up delay-6">
               <span class="inline-flex items-center gap-2 py-2">
-                <svg class="icon text-blue-400" aria-hidden="true"><use href="#i-map-pin"/></svg>Amsterdam, Netherlands
+                <svg class="icon text-blue-400" aria-hidden="true"><use href="#i-server"/></svg>Manager, Rack Production · Supermicro
               </span>
             </div>
           </div>
@@ -288,7 +288,7 @@
               <svg class="icon text-blue-400" aria-hidden="true"><use href="#i-shield-check"/></svg>
             </div>
           </div>
-          <p class="display text-4xl font-extrabold text-white"><span class="inline-block tabular-nums" data-target="70" data-suffix="%">70%</span> → <span class="inline-block tabular-nums" data-target="99.7" data-decimals="1" data-suffix="%">99.7%</span></p>
+          <p class="display text-4xl font-extrabold text-white"><span class="inline-block tabular-nums" data-target="70" data-prefix="≈" data-suffix="%">≈70%</span> → <span class="inline-block tabular-nums" data-target="99.7" data-decimals="1" data-suffix="%">99.7%</span></p>
           <p class="text-blue-400 text-sm font-medium mt-1">First Pass Yield</p>
           <p class="text-slate-300 text-sm mt-3 leading-relaxed">Lean routines, layout redesign, and 5S discipline at WWT's high-volume integration center.</p>
         </div>
@@ -307,13 +307,13 @@
 
         <div class="card card-hover glow-violet rounded-2xl p-6 shadow-lg reveal reveal-d3">
           <div class="flex items-center justify-between mb-4">
-            <span class="text-xs text-violet-400 uppercase tracking-wider font-semibold">Founded & scaled</span>
+            <span class="text-xs text-violet-400 uppercase tracking-wider font-semibold">Team growth</span>
             <div class="tint-violet w-10 h-10 rounded-xl flex items-center justify-center">
               <svg class="icon text-violet-400" aria-hidden="true"><use href="#i-users"/></svg>
             </div>
           </div>
           <p class="display text-4xl font-extrabold text-white"><span class="inline-block tabular-nums" data-target="4">4</span> → <span class="inline-block tabular-nums" data-target="40" data-suffix="+">40+</span></p>
-          <p class="text-violet-400 text-sm font-medium mt-1">Fabrication business</p>
+          <p class="text-violet-400 text-sm font-medium mt-1">People at Milimetra</p>
           <p class="text-slate-300 text-sm mt-3 leading-relaxed">At Milimetra, I went from operating precision machinery to managing the full P&amp;L, suppliers and client delivery.</p>
         </div>
       </div>
@@ -556,7 +556,7 @@
                   <p class="case-accent text-xs uppercase tracking-widest font-semibold">Recovery effort</p>
                   <svg class="icon case-accent" aria-hidden="true"><use href="#i-server"/></svg>
                 </div>
-                <p class="case-scale display font-extrabold case-accent mt-5" data-target="500" data-suffix="+">500+</p>
+                <p class="case-scale display font-extrabold case-accent mt-5">Hundreds</p>
                 <p class="text-sm text-slate-300 mt-1">of servers across multiple racks</p>
                 <div class="case-sustain mt-6 pt-5">
                   <span class="case-sustain-dot" aria-hidden="true"></span>
@@ -1172,9 +1172,9 @@
       <div class="max-w-4xl mx-auto px-6">
         <div class="contact-card rounded-2xl p-8 md:p-12 shadow-2xl text-center">
 
-          <h2 id="contact-heading" class="text-3xl font-extrabold tracking-tight">Let's build something serious</h2>
+          <h2 id="contact-heading" class="text-3xl font-extrabold tracking-tight">Let’s talk about operations</h2>
           <p class="text-slate-300 mt-4 max-w-xl mx-auto text-sm leading-relaxed">
-            I'm drawn to <span class="text-white font-medium">complex, high-tempo operations</span> where operational clarity is the difference between performance and chaos — manufacturing, hyperscale, defense, or any environment where execution cannot slip.
+            If you’re scaling a production team, opening a site or bringing engineering and manufacturing closer together, I’d like to hear what you’re working on.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-3 justify-center mt-8">
@@ -1189,7 +1189,7 @@
           </div>
 
           <div class="flex flex-wrap items-center justify-center gap-3 mt-7 text-slate-400">
-            <a href="assets/Ivan-Foschiera-CV.pdf" download class="inline-flex items-center gap-2 px-3 py-2 rounded-full hover:text-white hover:bg-white/5 transition text-sm"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download public CV</a>
+            <a href="assets/Ivan-Foschiera-CV.pdf" download class="inline-flex items-center gap-2 px-3 py-2 rounded-full hover:text-white hover:bg-white/5 transition text-sm"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download CV (PDF)</a>
             <a href="https://www.linkedin.com/in/ivanfoschiera" target="_blank" rel="noopener" aria-label="LinkedIn" class="inline-flex items-center justify-center w-11 h-11 rounded-full hover:text-white hover:bg-white/5 transition"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
             <a href="https://github.com/ivanfoschiera" target="_blank" rel="noopener" aria-label="GitHub" class="inline-flex items-center justify-center w-11 h-11 rounded-full hover:text-white hover:bg-white/5 transition"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
           </div>

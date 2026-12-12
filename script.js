@@ -99,6 +99,7 @@ const iconClose = document.getElementById('icon-close');
 
 function setMenu(open) {
   mobileMenu.hidden = !open;
+  if (open) mobileMenu.scrollTop = 0;
   menuToggle.setAttribute('aria-expanded', String(open));
   iconMenu.classList.toggle('hidden', open);
   iconClose.classList.toggle('hidden', !open);
@@ -107,6 +108,14 @@ menuToggle.addEventListener('click', () => setMenu(mobileMenu.hidden));
 mobileMenu.addEventListener('click', e => {
   if (e.target.closest('a')) setMenu(false);
 });
+// This is a disclosure, not a modal: allow keyboard focus to leave it.
+function closeMenuOutside(event) {
+  if (!mobileMenu.hidden && !mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) {
+    setMenu(false);
+  }
+}
+document.addEventListener('focusin', closeMenuOutside);
+document.addEventListener('pointerdown', closeMenuOutside);
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !mobileMenu.hidden) {
     setMenu(false);
