@@ -221,3 +221,43 @@ html[data-skin="glass"][data-glass="soft"] .card-hover.glow-amber:hover {
   }
   [data-skin="glass"][data-glass="soft"] .btn-primary { background: #2563eb; }
 }
+
+/* Keep the portrait fade inside the viewport and the controls above it. */
+@media (min-width: 1024px) {
+  [data-skin="glass"][data-glass="soft"] #top { overflow-x: clip; }
+  [data-skin="glass"][data-glass="soft"] .hero-portrait-shell {
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+/* Keep essential actions legible on glass and within a thumb's reach. */
+[data-skin="glass"][data-glass="soft"] #top .chip,
+[data-skin="glass"][data-glass="soft"] #top .display + p { color: #cbd5e1; }
+[data-skin="glass"][data-glass="soft"] .contact-card a[download] { min-height: 44px; }
+[data-skin="glass"][data-glass="soft"] .experience-summary a {
+  color: #93c5fd;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (max-width: 419px) {
+  [data-skin="glass"][data-glass="soft"] .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem;
+    margin-top: 1.5rem;
+  }
+  [data-skin="glass"][data-glass="soft"] .hero-actions a {
+    justify-content: center;
+    padding-inline: .25rem;
+    gap: .25rem;
+  }
+  [data-skin="glass"][data-glass="soft"] .hero-actions a:last-child { grid-column: 1 / -1; }
+}
+
+/* Give the desktop navigation and portrait card room on tablets. */
+@media (min-width: 1024px) and (max-width: 1200px) {
+  [data-skin="glass"][data-glass="soft"] #site-header nav > .gap-6 { gap: 1rem; }
+  [data-skin="glass"][data-glass="soft"] .hero-snapshot { margin-left: -1rem; width: 100%; }
+  [data-skin="glass"][data-glass="soft"] .hero-portrait-shell { right: -4rem; }
+}
