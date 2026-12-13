@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=1200,initial-scale=1">
+  <title>Ivan Foschiera | Portfolio preview</title>
+  <!-- Render at 1200 x 630 (device scale 1) once the two local fonts have loaded. -->
+  <style>
+    @font-face { font-family: Sora; src: url('../assets/fonts/Sora-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    @font-face { font-family: DM; src: url('../assets/fonts/DMSans-Variable.woff2') format('woff2'); font-weight: 100 900; }
+    * { box-sizing: border-box; margin: 0; }
+    body { font: 500 29px/1.35 DM, sans-serif; color: #f6faff; background: #070f20; }
+    main {
+      position: relative; isolation: isolate; width: 1200px; height: 630px;
+      padding: 72px 78px; display: flex; flex-direction: column; justify-content: space-between;
+      background: radial-gradient(92% 153% at 0 0,#183862 0,transparent 73%),
+                  radial-gradient(75% 140% at 105% 110%,#162e4d 0,transparent 70%);
+    }
+    main::before { content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(#b5e0ff07 1px,transparent 1px),linear-gradient(90deg,#b5e0ff07 1px,transparent 1px);
+      background-size: 60px 60px; }
+    .label { font: 600 23px/1.3 DM, sans-serif; color: #a5cfff; letter-spacing: .07em; display: flex; align-items: center; gap: 16px;}
+    .label::before { content: ""; width: 36px; height: 3px; background: #68b0ff; border-radius: 1.5px; }
+    h1 { font: 750 90px/1.12 Sora, sans-serif; letter-spacing: -.048em; }
+    h2 { font: 600 39px/1.35 Sora, sans-serif; letter-spacing: -.033em; margin: 18px 0 8px; color: #d7eaff; }
+    p { color: #b5cce5; }
+    footer { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 26px; border-top: 1px solid #b5e0ff36; font-size: 23px; color: #a8c5e2; }
+    strong { font: 650 25px Sora, sans-serif; letter-spacing: -.025em; color: #8cc5ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="label">AMSTERDAM AREA · NETHERLANDS</div>
+    <div>
+      <h1>Ivan Foschiera</h1>
+      <h2>AI Data Center Engineering &amp; Operations Leader</h2>
+      <p>Rack Integration · Contract Manufacturing · Hyperscale Infrastructure</p>
+    </div>
+    <footer><strong>foschiera.com</strong><span>Manager, Rack Production · Supermicro</span></footer>
+  </main>
+</body>
+</html>

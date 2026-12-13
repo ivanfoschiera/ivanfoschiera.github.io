@@ -10,6 +10,7 @@ Personal site of Ivan Foschiera, served by GitHub Pages at [foschiera.com](https
 - `assets/tailwind.css` — **compiled** Tailwind utilities (do not edit by hand)
 - `assets/fonts/` — self-hosted Sora + DM Sans variable fonts (woff2, latin subset)
 - `assets/Ivan-Foschiera-CV.pdf` — downloadable CV linked from the hero and contact sections
+- `src/share.html` — source of the social preview; render at 1200 × 630, scale 1, after the local fonts load
 - `favicon.svg`, `assets/apple-touch-icon.png`, `assets/og-image.jpg` — brand/preview assets
 
 ## Editing
@@ -30,7 +31,7 @@ The fluid type scale (clamp-based) is defined in `tailwind.config.js`; brand col
 
 ## Conventions
 
-- Semantic accent colors, one meaning everywhere: blue = operations/quality/digital, emerald = flow/supply chain, violet = people/leadership, amber = awards/recognition (emerald dot also marks availability status)
+- Semantic accent colors, one meaning everywhere: blue = operations/quality/digital, emerald = flow/supply chain, violet = people/leadership, amber = awards/recognition
 - Glass/backdrop-blur only on the sticky header and the hero "At a glance" card — all other cards are flat
 - Every animation is gated behind `prefers-reduced-motion`; final values are always in the markup
 - Touch targets ≥ 44 px; keyboard focus styles via `:focus-visible` in `style.css`
@@ -39,4 +40,4 @@ The fluid type scale (clamp-based) is defined in `tailwind.config.js`; brand col
 
 The public site uses the dedicated professional address `contact@foschiera.com` and LinkedIn. No contact form or third-party form backend is required. Personal telephone and the original private email are excluded from page markup, structured data, and the public CV.
 
-`src/cv.html` is the public CV source. Keep the complete private CV outside this repository and outside the public web root. Rebuild and visually review both PDF pages when changing CV content. Existing Git history is retained; removing details from the current site does not erase older commits, downloads, or search caches.
+`src/cv.html` is the public CV source. Keep the complete private CV outside this repository and outside the public web root. Rebuild the tagged two-page PDF with WeasyPrint 70 (`python3 -m weasyprint --pdf-tags src/cv.html assets/Ivan-Foschiera-CV.pdf`). Review both pages visually and in plain text before publishing. Existing Git history is retained; removing details from the current site does not erase older commits, downloads, or search caches.

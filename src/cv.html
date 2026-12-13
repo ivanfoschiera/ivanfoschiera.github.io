@@ -2,23 +2,26 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Ivan Foschiera - CV</title>
+<title>Ivan Foschiera - AI Data Center Engineering and Operations</title>
+<meta name="robots" content="noindex">
+<meta name="author" content="Ivan Foschiera">
+<meta name="description" content="Rack integration, contract manufacturing and hyperscale infrastructure leadership in the Netherlands.">
 <!--
   Source for assets/Ivan-Foschiera-CV.pdf. Public CV with a dedicated professional alias and no private contact details.
-  Regenerate with: npm run build:cv
+  Regenerate with: python3 -m weasyprint --pdf-tags src/cv.html assets/Ivan-Foschiera-CV.pdf (WeasyPrint 70).
 -->
 <style>
   @page {
     size: A4; margin: 12.7mm 15.9mm 10mm;
-    @bottom-left { content: "Ivan Foschiera"; font: 8pt Arial, sans-serif; color: #64748B; }
-    @bottom-right { content: counter(page) " / " counter(pages); font: 8pt Arial, sans-serif; color: #64748B; }
+    @bottom-left { content: "Ivan Foschiera"; font: 8pt Arial, sans-serif; color: #556579; }
+    @bottom-right { content: counter(page) " / " counter(pages); font: 8pt Arial, sans-serif; color: #556579; }
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 9pt;
+    font-size: 9.8pt;
     color: #1E293B;
-    line-height: 1.25;
+    line-height: 1.27;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -29,21 +32,21 @@
   .header-left { width: 63%; padding-right: 3.5mm; }
   .header-right { width: 37%; text-align: right; }
   .name { font-size: 28pt; font-weight: bold; margin-bottom: 2pt; }
-  .subtitle { font-size: 12pt; font-weight: bold; color: #2563EB; margin-bottom: 2.5pt; }
-  .tagline { font-size: 8pt; color: #64748B; }
-  .contact-line { font-size: 8.5pt; margin-bottom: 1.3pt; }
+  .subtitle { font-size: 12.2pt; font-weight: bold; color: #2563EB; margin-bottom: 2.5pt; }
+  .tagline { font-size: 8.7pt; color: #475569; }
+  .contact-line { font-size: 9pt; margin-bottom: 1.4pt; }
   .contact-line.link { color: #2563EB; }
-  .contact-line.muted { color: #64748B; margin-bottom: 0; }
+  .contact-line.muted { color: #556579; margin-bottom: 0; }
   .header-rule { border-bottom: 1.5pt solid #2563EB; margin-top: 4pt; margin-bottom: 6.5pt; }
 
   /* ── Sections ── */
   .section-title {
     font-size: 10pt; font-weight: bold; color: #2563EB; letter-spacing: 1.1pt;
     border-bottom: 0.75pt solid #2563EB;
-    margin-top: 8pt; margin-bottom: 3.5pt; padding-bottom: 1pt;
+    margin-top: 10pt; margin-bottom: 4pt; padding-bottom: 1.5pt;
     break-after: avoid;
   }
-  .profile { color: #475569; font-size: 9pt; margin-top: 3pt; margin-bottom: 6.5pt; }
+  .profile { color: #475569; font-size: 9.8pt; margin-top: 3pt; margin-bottom: 6.5pt; }
 
   /* ── Impact cards ── */
   .impact-row { display: flex; gap: 1.8mm; margin-top: 2.75pt; margin-bottom: 6.5pt; }
@@ -54,25 +57,25 @@
   .impact-card.blue  { background: #EFF6FF; border-bottom: 1pt solid #2563EB; }
   .impact-card.green { background: #ECFDF5; border-bottom: 1pt solid #059669; }
   .impact-card.amber { background: #FFFBEB; border-bottom: 1pt solid #D97706; }
-  .impact-number { font-size: 13pt; font-weight: bold; margin-bottom: 0.8pt; }
+  .impact-number { font-size: 13pt; font-weight: bold; margin-bottom: 1.15pt; }
   .impact-card.blue  .impact-number { color: #2563EB; }
   .impact-card.green .impact-number { color: #047857; }
   .impact-card.amber .impact-number { color: #B45309; }
-  .impact-label { font-size: 8.5pt; font-weight: bold; margin-bottom: 0.8pt; }
-  .impact-desc { font-size: 8pt; color: #475569; }
+  .impact-label { font-size: 9pt; font-weight: bold; margin-bottom: 1.15pt; }
+  .impact-desc { font-size: 8.6pt; color: #475569; }
 
   /* ── Experience ── */
   .job-header { break-inside: avoid; break-after: avoid; }
-  .job-title { font-size: 10pt; margin-top: 6pt; margin-bottom: 0.9pt; }
+  .job-title { font-size: 10.5pt; margin-top: 7.5pt; margin-bottom: 1.3pt; }
   .job-title .role { font-weight: bold; }
-  .job-title .sep { color: #94A3B8; font-size: 9pt; font-weight: normal; }
+  .job-title .sep { color: #94A3B8; font-size: 9.8pt; font-weight: normal; }
   .job-title .company { color: #2563EB; font-weight: bold; }
-  .job-meta { font-size: 8.5pt; color: #64748B; margin-bottom: 2.25pt; }
+  .job-meta { font-size: 9pt; color: #526278; margin-bottom: 2.25pt; }
   .job-meta .dates { font-style: italic; }
   .job-meta .sep { color: #94A3B8; font-style: normal; }
   .job-summary { color: #475569; margin-bottom: 2.25pt; }
   ul { list-style: none; }
-  li { color: #475569; font-size: 9pt; margin-left: 18pt; text-indent: -9pt; margin-bottom: 0.8pt; }
+  li { color: #475569; font-size: 9.8pt; margin-left: 18pt; text-indent: -9pt; margin-bottom: 1.15pt; }
   li::before { color: #2563EB; content: "•\00a0\00a0"; }
 
   /* ── Recommendation ── */
@@ -82,220 +85,172 @@
     margin-top: 2.75pt; margin-bottom: 6.5pt;
     break-inside: avoid;
   }
-  .quote-text { color: #64748B; font-size: 9pt; font-style: italic; margin-bottom: 2pt; }
-  .quote-attr { font-size: 8pt; color: #64748B; }
+  .quote-text { color: #334155; font-size: 10pt; font-style: italic; margin-bottom: 2pt; }
+  .quote-attr { font-size: 8.7pt; color: #475569; }
   .quote-attr .who { font-weight: bold; color: #1E293B; }
 
-  /* ── Credentials ── */
-  .cred-row { display: flex; gap: 3.5mm; margin-top: 2.75pt; }
-  .cred-col { width: 50%; }
-  .cred-heading { font-size: 9pt; font-weight: bold; margin-bottom: 1.4pt; }
-  .cred-item { font-size: 9pt; }
-  .cred-sub { font-size: 8.5pt; color: #64748B; }
-  .cred-gap { margin-bottom: 3.5pt; }
-  .award-title { font-size: 8.5pt; font-weight: bold; color: #1E293B; margin-bottom: 0.5pt; }
-  .cred-block { margin-top: 3.5pt; }
-
+  /* Keep the second page in a single text flow for readers and resume parsers. */
   .page-break { break-before: page; margin-top: 0; }
-  .job-block { break-inside: avoid; }
-  li strong { color: #1E293B; }
-  .cred-col ul li { font-size: 8.5pt; }
+  h3.job-title { font-weight: normal; }
+  .job-block, .entry { break-inside: avoid; }
+  .entry { margin-block: 4pt; color: #38495e; }
+  .entry strong, li strong { color: #1E293B; }
+  .entry a { color: #1d4ed8; }
+  .earlier { margin-top: 6pt; }
+  .role-line { margin: 1.5pt 0; color: #38495e; }
+  .role-line .dates { color: #556579; font-size: 9pt; }
+  .page-two { line-height: 1.33; }
+  .page-two .section-title:not(.page-break) { margin-top: 12pt; }
   @media screen { body { max-width: 800px; margin: 24px auto; padding: 24px; } }
-
-  /* Footer */
-  .footer-rule { border-bottom: 0.5pt solid #E2E8F0; margin-top: 0; margin-bottom: 0; }
-  .footer-line { font-size: 7.5pt; color: #94A3B8; text-align: center; }
 </style>
 </head>
 <body>
-
 <div class="header">
   <div class="header-left">
-    <div class="name">Ivan Foschiera</div>
-    <div class="subtitle">Manufacturing &amp; Operations Leadership<br>AI Rack Integration &amp; Data Center Infrastructure</div>
-    <div class="tagline">Contract Manufacturing&nbsp;&nbsp;·&nbsp;&nbsp;Operational Excellence&nbsp;&nbsp;·&nbsp;&nbsp;People Leadership</div>
+    <h1 class="name">Ivan Foschiera</h1>
+    <div class="subtitle">AI Data Center Engineering &amp; Operations Leader</div>
+    <div class="tagline">Rack Integration · Contract Manufacturing · Hyperscale Infrastructure</div>
   </div>
   <div class="header-right">
     <div class="contact-line link"><a href="mailto:contact@foschiera.com">contact@foschiera.com</a></div>
-    <div class="contact-line link"><a href="https://linkedin.com/in/ivanfoschiera">linkedin.com/in/ivanfoschiera</a></div>
-    <div class="contact-line link"><a href="https://github.com/ivanfoschiera">github.com/ivanfoschiera</a></div>
+    <div class="contact-line link"><a href="https://www.linkedin.com/in/ivanfoschiera/">linkedin.com/in/ivanfoschiera</a></div>
     <div class="contact-line link"><a href="https://foschiera.com">foschiera.com</a></div>
-    <div class="contact-line muted">Amsterdam, Netherlands</div>
+    <div class="contact-line link"><a href="https://github.com/ivanfoschiera">github.com/ivanfoschiera</a></div>
+    <div class="contact-line muted">Amsterdam area, Netherlands</div>
   </div>
 </div>
 <div class="header-rule"></div>
 
-<div class="section-title">PROFILE</div>
-<p class="profile">Manufacturing and operations leader with <strong>20+ years in Europe and Brazil</strong>. Progressed from production technician to general manager at Milimetra, growing a team from four to 40+ with full P&amp;L responsibility. Led a <strong>500-person site</strong> and production and engineering teams in hyperscale hardware. Now building Supermicro’s European rack integration team. Twice recognized with WWT’s <strong>Leader 100 Award</strong> for developing people and leading teams.</p>
+<h2 class="section-title">PROFILE</h2>
+<p class="profile">I’m building <strong>Supermicro’s European rack integration team for AI data centers</strong>. Over 20 years in manufacturing and operations, I’ve run a 500-person site and led 70+ people in production and engineering. I bring engineers and technicians together at the rack to solve build problems and coach supervisors to make decisions on the floor.</p>
 
-<div class="section-title">SELECTED IMPACT</div>
+<h2 class="section-title">SELECTED IMPACT</h2>
 <div class="impact-row">
   <div class="impact-card blue">
     <div class="impact-number">≈70% → 99.7%</div>
-    <div class="impact-label">First Pass Yield</div>
-    <div class="impact-desc">Lean routines, layout redesign &amp; 5S discipline at WWT's high-volume integration center</div>
+    <div class="impact-label">Rack first-pass yield</div>
+    <div class="impact-desc">At WWT, 32 modular cabling stations and in-process checks helped us reach 99.7% in 2022.</div>
   </div>
   <div class="impact-card green">
     <div class="impact-number">7h → 2h</div>
-    <div class="impact-label">Line-Side Inventory Coverage</div>
-    <div class="impact-desc">Less line-side stock to search through and count at a 500-person hyperscale site</div>
+    <div class="impact-label">Line-side inventory</div>
+    <div class="impact-desc">At Material in Motion, we measured delivery of complete orders rather than individual parts.</div>
   </div>
   <div class="impact-card amber">
-    <div class="impact-number">4 → 40+</div>
-    <div class="impact-label">Team Growth at Milimetra</div>
-    <div class="impact-desc">Grew the team as general manager with full P&amp;L responsibility.</div>
+    <div class="impact-number">500</div>
+    <div class="impact-label">People at one manufacturing site</div>
+    <div class="impact-desc">Coached frontline leaders to run shifts and resolve issues across teams.</div>
   </div>
 </div>
 
-<div class="section-title">PROFESSIONAL EXPERIENCE</div>
+<h2 class="section-title">PROFESSIONAL EXPERIENCE</h2>
 
 <div class="job-block">
   <div class="job-header">
-    <div class="job-title"><span class="role">Manager, Rack Production</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Supermicro</span></div>
-    <div class="job-meta"><span class="dates">Nov 2026 - Present</span></div>
+    <h3 class="job-title"><span class="role">Manager, Rack Production</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">Supermicro</span></h3>
+    <div class="job-meta"><span class="dates">Nov 2026 - Present</span><span class="sep">&nbsp; · &nbsp;</span>'s-Hertogenbosch, Netherlands</div>
   </div>
-  <p class="job-summary">Building the European rack integration team for AI and data center infrastructure. Supermicro’s liquid-cooled systems include NVIDIA Grace Blackwell and Vera Rubin NVL72 racks.</p>
+  <p class="job-summary">Lead hiring, training and process transfer for rack integration in Europe. Supermicro’s liquid-cooled portfolio includes <a href="https://www.supermicro.com/en/products/rack/srs-gb300-nvl72">NVIDIA Grace Blackwell</a> and <a href="https://www.supermicro.com/en/accelerators/nvidia/vera-rubin">Vera Rubin NVL72</a> systems.</p>
   <ul>
-    <li>Recruit and train engineers, technicians and inventory staff for rack production.</li>
-    <li>Work with global engineering and operations teams to bring rack integration processes to Europe.</li>
-    <li>Coordinate factory handovers with field service teams supporting customer deployments.</li>
+    <li>Recruit engineers, technicians and inventory specialists. Tailor hands-on training to each role.</li>
+    <li>Work with global engineering teams to turn rack designs into repeatable builds and coordinate handoffs to field service teams deploying racks at customer sites.</li>
   </ul>
 </div>
 
 <div class="job-block">
   <div class="job-header">
-    <div class="job-title"><span class="role">Team Manager, DC Operations - Infrastructure</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Leaseweb</span></div>
-    <div class="job-meta"><span class="dates">Sep 2026 - Oct 2026</span></div>
+    <h3 class="job-title"><span class="role">Team Manager, DC Operations - Infrastructure</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">Leaseweb</span></h3>
+    <div class="job-meta"><span class="dates">Sep 2026 - Oct 2026</span><span class="sep">&nbsp; · &nbsp;</span>Haarlem, Netherlands</div>
   </div>
-  <p class="job-summary">Led the infrastructure team within data center operations, combining technical delivery, people development and cross-functional coordination.</p>
   <ul>
-    <li>Coordinated the <strong>recovery of hundreds of servers across multiple racks</strong> in approximately one month.</li>
-    <li>Built a <strong>shared recovery tracker</strong> with milestones and per-server progress, giving engineers and senior leadership a consistent view of the work.</li>
-    <li>Established weekly one-to-ones and regular feedback focused on development, engagement and clear ownership.</li>
-    <li>Identified and recommended improvements in onboarding, cross-training, standard work and visual management.</li>
+    <li>Led the data center infrastructure team and coordinated the recovery of <strong>hundreds of servers across multiple racks in about a month</strong>.</li>
+    <li>Built a shared tracker showing milestones for each server so engineers and senior leaders could follow the same recovery plan.</li>
+    <li>Held weekly one-on-ones and identified gaps in onboarding, cross-training and standard work.</li>
   </ul>
 </div>
 
 <div class="job-block">
   <div class="job-header">
-    <div class="job-title"><span class="role">Senior Manager, Production</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">World Wide Technology</span></div>
-    <div class="job-meta"><span class="dates">Nov 2021 - Dec 2025</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Amsterdam, Netherlands&nbsp;&nbsp;·&nbsp;&nbsp;Team: 70+</div>
+    <h3 class="job-title"><span class="role">Senior Manager, Production</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">World Wide Technology</span></h3>
+    <div class="job-meta"><span class="dates">Nov 2021 - Dec 2025</span><span class="sep">&nbsp; · &nbsp;</span>Amsterdam, Netherlands</div>
   </div>
+  <p class="job-summary">Led <strong>70+ people in production and engineering</strong> at WWT’s European Integration Center, accountable for safety, quality, delivery and cost across server, storage and networking builds. WWT’s technology partners include <a href="https://www.wwt.com/partner/microsoft/overview">Microsoft</a> and <a href="https://www.wwt.com/partner/apple/overview">Apple</a>.</p>
   <ul>
-    <li>Led production and engineering for hyperscale hardware, accountable for cost, quality and delivery. WWT’s broader partner network includes Microsoft and Apple.</li>
-    <li>Raised <strong>first-pass yield from around 70% to 99.7%</strong> through line redesign, 5S, standard work, and structured root cause analysis.</li>
-    <li>Built <strong>daily Gemba, shift handover, escalation, and KPI routines</strong> with senior client engineering and supply chain stakeholders.</li>
-    <li>Delivered a <strong>multi-site MES rollout</strong> for end-to-end traceability and real-time visibility; built dashboards for forecast accuracy, WIP, bottlenecks, and leadership performance.</li>
-    <li>Developed leaders through coaching, development plans, and succession mapping. Received the <strong>Leader 100 Award in 2022 and 2023</strong> with a 100% team acceptance score.</li>
+    <li>Raised rack first-pass yield from <strong>about 70% to 99.7%</strong>. Led the line redesign, co-designed 32 modular cabling stations and introduced quality checks at key stages of integration.</li>
+    <li>Led a multi-site manufacturing execution system (MES) rollout. Built dashboards that let supervisors trace work in progress and identify bottlenecks.</li>
+    <li>Coached supervisors and developed successors across shifts. Team feedback earned me the <strong>Leader 100 Award in 2022 and 2023</strong>.</li>
   </ul>
 </div>
 
 <div class="job-block">
   <div class="job-header">
-    <div class="job-title"><span class="role">Site Manager</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Material in Motion</span></div>
-    <div class="job-meta"><span class="dates">Nov 2019 - Oct 2021</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Amsterdam, Netherlands&nbsp;&nbsp;·&nbsp;&nbsp;Team: 500+</div>
+    <h3 class="job-title"><span class="role">Site Manager</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">Material in Motion</span></h3>
+    <div class="job-meta"><span class="dates">Nov 2019 - Oct 2021</span><span class="sep">&nbsp; · &nbsp;</span>Amsterdam, Netherlands</div>
   </div>
+  <p class="job-summary">Ran a <strong>500-person contract manufacturing site</strong> supplying data center hardware to a hyperscale customer.</p>
   <ul>
-    <li>Led a <strong>500-person site</strong> assembling and configuring hyperscale data center hardware under strict SLAs, security clearance, and continuous quality audits.</li>
-    <li>Reduced <strong>line-side inventory coverage from 7 hours to 2 hours</strong> by aligning production, client logistics, and the 3PL around complete orders within one hour.</li>
-    <li>Maintained <strong>100% SLA continuity through COVID-19</strong> with workforce restructuring, daily risk reviews, and layout changes, with no client penalties or revenue impact.</li>
-    <li>Established cross-functional governance, standard work, tier meetings, and a frontline leadership team able to run all shifts independently.</li>
+    <li>Cut line-side inventory coverage <strong>from seven hours to two</strong> by agreeing with the customer and logistics provider to measure complete orders delivered within one hour.</li>
+    <li>Maintained service levels throughout COVID-19 by adjusting staffing and layout and reviewing risks daily.</li>
+    <li>Developed frontline leaders who could run each shift and resolve issues directly with engineering and logistics.</li>
   </ul>
 </div>
 
-<div class="section-title page-break">PROFESSIONAL EXPERIENCE CONTINUED</div>
+<div class="page-two">
+<h2 class="section-title page-break">PROFESSIONAL EXPERIENCE CONTINUED</h2>
 
 <div class="job-block">
   <div class="job-header">
-    <div class="job-title"><span class="role">Supply Chain Integration Manager</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Material in Motion</span></div>
-    <div class="job-meta"><span class="dates">Jun 2018 - Oct 2019</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Amsterdam, Netherlands</div>
+    <h3 class="job-title"><span class="role">Supply Chain Integration Manager</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">Material in Motion</span></h3>
+    <div class="job-meta"><span class="dates">Jun 2018 - Oct 2019</span><span class="sep">&nbsp; · &nbsp;</span>Amsterdam, Netherlands</div>
   </div>
   <ul>
-    <li>Led integration across <strong>3PL partners, production, and outbound logistics</strong>, with accountability for flow continuity, working capital efficiency, and on-time SLA delivery.</li>
-    <li>Redesigned material handoffs and resolved supplier and planning escalations through clear ownership and daily controls.</li>
-    <li>Led operational integration through a <strong>client ERP transition</strong>, mapping workflows and training teams to protect continuity and data integrity.</li>
-  </ul>
-</div>
-
-<div class="job-block">
-  <div class="job-header">
-    <div class="job-title"><span class="role">Inventory Control Supervisor</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Material in Motion</span></div>
-    <div class="job-meta"><span class="dates">Aug 2016 - May 2018</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Amsterdam, Netherlands</div>
-  </div>
-  <ul>
-    <li>Led <strong>inventory control, cycle counts and variance management</strong> at Material in Motion in the Netherlands, where the business supported Google’s European hardware supply chain.</li>
-    <li>Deployed real-time inventory tracking, root cause analysis, and daily warehouse-production-planning routines to reduce stock-driven stoppages, discrepancies, and excess safety stock.</li>
+    <li>Connected production and third-party logistics (3PL) operations from receiving and kitting through assembly and shipping. Clarified responsibility at each handoff to resolve supplier and planning issues.</li>
+    <li>Mapped workflows and trained teams as a global technology customer moved to a new enterprise resource planning (ERP) system.</li>
   </ul>
 </div>
 
 <div class="job-block">
   <div class="job-header">
-    <div class="job-title"><span class="role">IT Support Specialist, Operations Systems</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Milimetra</span></div>
-    <div class="job-meta"><span class="dates">Jan 2015 - Jun 2016</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Remote&nbsp;&nbsp;·&nbsp;&nbsp;Contract</div>
+    <h3 class="job-title"><span class="role">Inventory Control Supervisor</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">Material in Motion</span></h3>
+    <div class="job-meta"><span class="dates">Aug 2016 - May 2018</span><span class="sep">&nbsp; · &nbsp;</span>Amsterdam, Netherlands</div>
   </div>
   <ul>
-    <li>Provided <strong>remote IT support for around 40 users</strong> during relocation to the Netherlands, maintaining access, endpoints, and essential operational tools for the team in Brazil.</li>
+    <li>Led inventory control in the Netherlands at Material in Motion, which supported <strong>Google’s European hardware supply chain</strong>.</li>
+    <li>Introduced real-time inventory tracking and cycle counts. Worked with warehouse, production and planning teams to trace recurring stock discrepancies to their source.</li>
   </ul>
 </div>
 
-<div class="job-block">
-  <div class="job-header">
-    <div class="job-title"><span class="role">General Manager</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Milimetra</span></div>
-    <div class="job-meta"><span class="dates">Sep 2006 - Dec 2014</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Greater Florianópolis, Brazil</div>
-  </div>
-  <ul>
-    <li>Grew the aluminum and glass fabrication and installation business from <strong>4 to 40+ people</strong>, with <strong>full P&amp;L ownership</strong> and responsibility for suppliers, quality and client delivery.</li>
-    <li>Planned fabrication, installation and inspection across concurrent projects. Worked with engineers and clients to resolve technical constraints and set quality and delivery standards.</li>
-  </ul>
+<div class="job-block earlier">
+  <h3 class="job-title"><span class="role">Earlier career</span><span class="sep">&nbsp; · &nbsp;</span><span class="company">Milimetra</span><span class="sep">&nbsp; · &nbsp;</span>Greater Florianópolis, Brazil</h3>
+  <p class="role-line">IT Support Specialist, Operations Systems <span class="dates">· Jan 2015 - Jun 2016 · Remote contract</span></p>
+  <p class="role-line">General Manager <span class="dates">· Sep 2006 - Dec 2014</span></p>
+  <p class="role-line">Production Technician <span class="dates">· Feb 2002 - Aug 2006</span></p>
+  <p class="entry">Held <strong>full P&amp;L responsibility</strong> as general manager and grew the fabrication and installation team from four people to more than 40.</p>
 </div>
 
-<div class="job-block">
-  <div class="job-header">
-    <div class="job-title"><span class="role">Production Technician</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span><span class="company">Milimetra</span></div>
-    <div class="job-meta"><span class="dates">Feb 2002 - Aug 2006</span><span class="sep">&nbsp;&nbsp;·&nbsp;&nbsp;</span>Greater Florianópolis, Brazil</div>
-  </div>
-  <ul>
-    <li>Operated precision machinery, assembled aluminum and glass structures and inspected components. Worked alongside engineers and installation crews on large projects before moving into general management.</li>
-  </ul>
-</div>
+<h2 class="section-title">TECHNICAL &amp; LEADERSHIP SKILLS</h2>
+<p class="entry"><strong>AI data centers:</strong> Rack integration, hardware quality, cabling workflows and field service handoffs.</p>
+<p class="entry"><strong>Data center operations:</strong> Server recovery, technical team leadership, cross-training and deployment coordination.</p>
+<p class="entry"><strong>AI infrastructure engineering:</strong> Manufacturing engineering for rack-scale hardware, workstation design, cycle-time analysis and quality gates.</p>
+<p class="entry"><strong>Contract manufacturing:</strong> Site management, cost and delivery accountability, Lean Six Sigma, 5S, root cause analysis, MES, ERP and supplier performance.</p>
 
-<div class="section-title">RECOMMENDATION</div>
+<h2 class="section-title">LEADERSHIP RECOGNITION</h2>
+<p class="entry"><strong>Leader 100 Award · World Wide Technology · 2022 and 2023.</strong> Received a 100% leadership acceptance rating from my team in both years.</p>
 <div class="quote-card">
-  <div class="quote-text">"Great leaders teach you skills, but the exceptional ones shape how you think and how you lead. Ivan is one of those rare leaders. Under his leadership, I learned a great deal about production management, operational discipline, and leadership in high-performance environments. More importantly, I learned valuable lessons about integrity, humility, and staying grounded while growing in your career."</div>
-  <div class="quote-attr"><span class="who">Sweetsell Tatac</span>&nbsp;&nbsp;—&nbsp;&nbsp;Production Manager, direct report · March 2026</div>
+  <div class="quote-text">“Ivan is a transformational leader who naturally inspires the people around him to grow, challenge themselves, and strive for excellence.”</div>
+  <div class="quote-attr"><span class="who">Sweetsell Tatac</span> · Production Manager, direct report · LinkedIn recommendation, March 2026</div>
 </div>
 
-<div class="section-title">CREDENTIALS &amp; AWARDS</div>
-<div class="cred-row">
-  <div class="cred-col">
-    <div class="cred-heading">Education</div>
-    <div class="cred-item">BBA International Business - Amsterdam UAS (AMSIB)</div>
-    <div class="cred-sub cred-gap">2024 - In progress</div>
-    <div class="cred-heading">Certifications</div>
-    <ul>
-      <li>Lean Six Sigma Green Belt</li>
-      <li>CompTIA IT Fundamentals+</li>
-      <li>TOEFL iBT - C1 English (Aug 2024)</li>
-      <li>Amateur Radio Licence HAREC - PA9ICQ (Jan 2026)</li>
-    </ul>
-    <div class="cred-heading cred-block">Languages</div>
-    <div class="cred-item">Portuguese - Native&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;English - Full professional (C1)</div>
-  </div>
-  <div class="cred-col">
-    <div class="cred-heading">Awards</div>
-    <div class="award-title">Leader 100 Award - World Wide Technology</div>
-    <div class="cred-sub">2022 &amp; 2023 - 100% team acceptance as a leader</div>
-    <div class="cred-sub cred-gap">Highest possible trust score awarded by WWT to a leader.</div>
-    <div class="cred-heading">Core Skills</div>
-    <div class="cred-sub cred-gap">Lean &amp; CI · MES · ERP · Gemba · 5S · JIT &amp; Pull Systems · Standard Work · Tier Management · KPI Dashboards · Client Governance · SQDC · Traceability · 3PL Management · Leader Coaching · Analytics · AI-assisted Operations</div>
-    <div class="cred-heading">Volunteering</div>
-    <div class="cred-item">Independent Research Lead - Sosarian</div>
-    <div class="cred-sub">Jan 2026 - Present · AI, assistive technology &amp; human behavior research</div>
-  </div>
+<h2 class="section-title">EDUCATION &amp; CREDENTIALS</h2>
+<p class="entry"><strong>BBA, International Business</strong> · Amsterdam University of Applied Sciences (AMSIB) · 2024 - Present (in progress)</p>
+<p class="entry"><strong>Certifications:</strong> Lean Six Sigma Green Belt · CompTIA IT Fundamentals+ · TOEFL iBT (C1) · Amateur Radio Licence, Full (HAREC)</p>
+<p class="entry"><strong>Languages:</strong> English (full professional proficiency, C1) · Portuguese (native)</p>
+
+<h2 class="section-title">APPLIED RESEARCH &amp; WRITING</h2>
+<p class="entry"><strong>Independent Research Lead · Sosarian</strong> · Volunteer · Jan 2026 - Present</p>
+<p class="entry">Lead research on assistive technology that uses AI, audio and behavioral signals to give feedback to neurodivergent people and others working under pressure.</p>
+<p class="entry"><strong>Guest writer · Blog do iPhone</strong> · April 2015</p>
+<p class="entry">Reviewed the <a href="https://blogdoiphone.com/reviews/tryon-apple-watch/">original Apple Watch</a> for Brazilian readers, covering build quality, the Digital Crown and haptic feedback.</p>
 </div>
-
-<div class="footer-rule"></div>
-<div class="footer-line"><a href="https://foschiera.com">foschiera.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;Amsterdam, Netherlands</div>
-
 </body>
 </html>

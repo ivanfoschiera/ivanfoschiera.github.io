@@ -675,3 +675,43 @@ html #site-header.header-hidden:has(:focus-visible) { transform: none; }
 .company-dot { background: rgb(var(--company-rgb)); }
 .company-icon { background: rgba(var(--company-rgb),.12); }
 .company-card.card-hover:hover { border-color: rgba(var(--company-rgb),.35); box-shadow: 0 0 36px rgba(var(--company-rgb),.08); }
+
+/* One quieter full-width card keeps the early roles and their dates accessible. */
+.earlier-career {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 2.5rem;
+  row-gap: 0.875rem;
+  align-content: center;
+}
+.earlier-career .experience-summary { margin: 0; }
+.earlier-roles {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  display: grid;
+  gap: .625rem;
+  padding-inline-start: 1.75rem;
+  border-inline-start: 1px solid rgba(167,139,250,.23);
+}
+.earlier-roles dt { font-weight: 600; line-height: 1.35; }
+.earlier-roles dd { margin: .08rem 0 0; color: #a5b4ca; font-size: .8125rem; }
+@media (max-width: 767px) {
+  .earlier-career { grid-template-columns: minmax(0, 1fr); }
+  .earlier-roles { grid-column: auto; grid-row: auto; padding-inline-start: 0; padding-top: .875rem; border-inline-start: 0; border-top: 1px solid rgba(167,139,250,.23); }
+}
+
+/* Keep the headline and CV in the first mobile viewport. */
+.hero-intro .work-modes::before { content: " · "; }
+@media (max-width: 767px) {
+  .hero-intro { display: flex; flex-direction: column; min-width: 0; }
+  .hero-intro .hero-actions { margin-top: 1.5rem; animation-delay: .32s; }
+  .hero-intro .senna-block { order: 1; margin-top: .75rem; animation-delay: .4s; }
+  .hero-intro > :last-child { order: 2; }
+}
+@media (max-width: 459px) {
+  .hero-intro .work-modes { display: block; }
+  .hero-intro .work-modes::before { content: none; }
+  .hero-intro h1 { font-size: clamp(2.25rem, 11.6vw, 2.875rem); }
+}
