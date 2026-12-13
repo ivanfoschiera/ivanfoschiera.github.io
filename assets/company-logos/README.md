@@ -11,4 +11,5 @@ Official marks, locally hosted for the career-history section. Names and marks b
 
 Retrieved 10 November 2026.
 
-- Sosarian Technologies: https://sosarian.com/logo.png (original JPEG file, retrieved 13 December 2026).
+- Sosarian Technologies: https://sosarian.com/ (original SVG favicon; the path is identical to the header symbol).
+- App icons in `assets/software/`: original icons embedded in the corresponding product entries on https://sosarian.com/.
