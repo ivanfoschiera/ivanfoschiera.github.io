@@ -10,3 +10,5 @@ Official marks, locally hosted for the career-history section. Names and marks b
 - Milimetra: https://www.linkedin.com/company/110396936/ (verified company image from the LinkedIn experience entry, saved locally)
 
 Retrieved 10 November 2026.
+
+- Sosarian Technologies: https://sosarian.com/logo.png (original JPEG file, retrieved 13 December 2026).

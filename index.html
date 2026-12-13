@@ -29,7 +29,7 @@
   <link rel="preload" href="assets/fonts/DMSans-Variable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/ivan-foschiera-portrait.jpg" as="image" fetchpriority="high" />
   <link rel="stylesheet" href="assets/tailwind.css" />
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=8" />
   <!-- Skins, set by attributes on <html>:
        data-skin="glass" data-glass="soft" = soft glass (default) · data-skin="glass" = bold glass · neither = classic.
        Preview any of them with ?skin=soft, ?skin=glass or ?skin=classic. -->
@@ -752,6 +752,23 @@
           <a class="contact-link text-sm mt-3" href="#case-leaseweb">Read the case study <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
         </article>
 
+        <article id="nutritech" data-company="sosarian" class="company-card card card-hover rounded-2xl p-6 shadow-lg reveal" aria-labelledby="sosarian-role">
+          <div class="experience-heading-row">
+            <div class="experience-heading-copy">
+              <p class="experience-dates company-accent text-xs font-semibold uppercase tracking-wider"><span class="company-dot" aria-hidden="true"></span>Mar 2026 – Jul 2026</p>
+              <h3 class="text-base font-bold">Sosarian Technologies</h3>
+              <p id="sosarian-role" class="text-slate-300 text-sm font-semibold mt-0.5">Independent iOS Developer</p>
+              <p class="experience-location text-slate-400 text-xs mt-0.5">Netherlands · iPhone &amp; Apple Watch</p>
+            </div>
+            <img class="company-logo" src="assets/company-logos/sosarian.jpg" alt="" width="40" height="40" loading="lazy" decoding="async">
+          </div>
+          <div class="project-story text-slate-300 text-sm leading-relaxed">
+            <p>The idea for <strong class="text-white font-semibold">NutriTech</strong> came from a university project. As the sole developer, I built and shipped a nutrition and training app for iPhone and Apple Watch using SwiftUI and HealthKit.</p>
+            <p class="mt-3">I put the set log and rest timer on the watch so people could train without reaching for their phones between sets.</p>
+            <a class="contact-link text-sm mt-3" href="https://apps.apple.com/app/nutritech/id6746546476">View NutriTech on the App Store <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          </div>
+        </article>
+
         <article data-company="wwt" class="company-card card card-hover rounded-2xl p-6 shadow-lg reveal reveal-d1">
           <div class="experience-header">
             <p class="experience-dates company-accent text-xs font-semibold uppercase tracking-wider"><span class="company-dot" aria-hidden="true"></span>Nov 2021 – Dec 2025</p>
@@ -1088,7 +1105,19 @@
 
       </div>
 
-      <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="mt-5 grid grid-cols-1 md:grid-cols-3 gap-5">
+
+        <article id="translator" class="card card-hover rounded-2xl p-6 reveal reveal-d4" aria-labelledby="translator-heading">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="tint-blue w-10 h-10 rounded-xl flex items-center justify-center">
+              <svg class="icon text-blue-400" aria-hidden="true"><use href="#i-phone"/></svg>
+            </div>
+            <h3 class="font-semibold text-sm">Independent project</h3>
+          </div>
+          <p id="translator-heading" class="text-sm font-semibold">Translator · Live interpretation for iPhone</p>
+          <p class="text-slate-400 text-xs mt-0.5">Dec 2026 · Private TestFlight beta</p>
+          <p class="text-slate-300 text-sm mt-3 leading-relaxed">I built Translator to follow conversations in another language through headphones. In silent mode, if the headphones disconnect, the app switches to captions instead of playing the translation out loud.</p>
+        </article>
 
         <div class="card card-hover glow-violet rounded-2xl p-6 reveal reveal-d4">
           <div class="flex items-center gap-3 mb-5">

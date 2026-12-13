@@ -676,6 +676,27 @@ html #site-header.header-hidden:has(:focus-visible) { transform: none; }
 .company-icon { background: rgba(var(--company-rgb),.12); }
 .company-card.card-hover:hover { border-color: rgba(var(--company-rgb),.35); box-shadow: 0 0 36px rgba(var(--company-rgb),.08); }
 
+/* A compact entry for independent development keeps the career pairs together. */
+#nutritech, #translator { scroll-margin-top: calc(var(--header-h) + 20px); }
+#nutritech {
+  --company-rgb: 125,211,252;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1rem 2.5rem;
+  align-items: start;
+}
+#nutritech .company-logo { padding: 0; object-fit: contain; background: #0b0b0b; }
+#nutritech .project-story {
+  padding-inline-start: 1.75rem;
+  border-inline-start: 1px solid rgba(var(--company-rgb),.23);
+}
+#nutritech .contact-link { margin-block: .35rem -.5rem; }
+@media (max-width: 767px) {
+  #nutritech { grid-template-columns: minmax(0, 1fr); }
+  #nutritech .project-story { padding-inline-start: 0; border-inline-start: 0; }
+}
+
 /* One quieter full-width card keeps the early roles and their dates accessible. */
 .earlier-career {
   grid-column: 1 / -1;
